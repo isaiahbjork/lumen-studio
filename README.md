@@ -4,6 +4,10 @@ The website of a three-person brand and product design studio in Portland: home,
 
 ![The dot drops and bounces off "Brands" and "people", the work grid's aperture hover, then clicking through the six identity systems](docs/scroll.gif)
 
+**Case study (54 s)** · click the frame to play
+
+[![Lumen Studio case study video, 54 seconds](docs/case-study-poster.jpg)](https://isaiahbjork.github.io/lumen-studio/case-study.mp4)
+
 **Live site:** https://isaiahbjork.github.io/lumen-studio/
 
 ## What's inside
