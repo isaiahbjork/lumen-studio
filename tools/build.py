@@ -72,7 +72,7 @@ def page(r, title, desc, current, body, path="", og="studio-1"):
         <div><div class="footer_label">Pages</div><div class="footer_link-list"><a class="footer_link" href="{r}work.html">Work</a><a class="footer_link" href="{r}about.html">Studio</a><a class="footer_link" href="{r}services.html">Services</a><a class="footer_link" href="{r}contact.html">Contact</a></div></div>
         <div><div class="footer_label">Say hello</div><div class="footer_link-list"><a class="footer_link" href="mailto:{STUDIO["email"]}">{STUDIO["email"]}</a></div></div>
       </div>
-      <div class="footer_bottom"><span>© 2026 Lumen Studio</span><span>Set in Inter Tight</span></div>
+      <div class="footer_bottom"><span>© 2026 Lumen Studio. Client names, quotes and figures on this site are illustrative.</span><span>Set in Inter Tight</span></div>
     </div></div>
   </footer>
 </div>
