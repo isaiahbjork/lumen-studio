@@ -1,4 +1,4 @@
-/* Lumen Studio. Each block maps to one Webflow interaction or a small embed (see WEBFLOW_BUILD.md §6). */
+/* Lumen Studio. Each block maps to one Webflow interaction or a small embed (see docs/webflow-port.md §6). */
 (() => {
   const d = document;
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
