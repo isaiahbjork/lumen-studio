@@ -40,11 +40,11 @@ Static HTML, one CSS file (`site/css/lumen.css`) and one vanilla JS file (`site/
 
 ## Performance
 
-Lighthouse 12.8, mobile, on the live home page (measured 2026-12-05):
+Lighthouse 12.8, mobile, on the live home page (measured 2026-12-06, median of three runs):
 
 | Performance | Accessibility | Best practices | SEO | LCP | TBT | CLS |
 |---|---|---|---|---|---|---|
-| 100 | 100 | 100 | 100 | 1.4 s | 0 ms | 0 |
+| 100 | 100 | 100 | 100 | 1.3 s | 0 ms | 0 |
 
 ## Run locally
 
