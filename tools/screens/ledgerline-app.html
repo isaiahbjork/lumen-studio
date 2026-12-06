@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body { font-family: 'Inter Tight'; background: #F6F7F5; color: #151A1E; width: 1440px; font-feature-settings: 'tnum'; }
+.app { display: grid; grid-template-columns: 232px 1fr; min-height: 900px; }
+.side { background: #151A1E; color: #C9CFCC; padding: 28px 20px; display: flex; flex-direction: column; gap: 4px; }
+.logo { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 700; font-size: 19px; letter-spacing: -.02em; margin-bottom: 36px; }
+.logo i { width: 22px; height: 22px; border-bottom: 4px solid #2F9E5B; border-left: 4px solid #2F9E5B; display: block; }
+.side a { padding: 10px 12px; border-radius: 8px; font-size: 15px; display: flex; justify-content: space-between; }
+.side a.on { background: #232A30; color: #fff; }
+.side a b { font-weight: 500; color: #8A938F; }
+.side .foot { margin-top: auto; font-size: 13px; color: #8A938F; }
+main { padding: 32px 44px; }
+.top { display: flex; justify-content: space-between; align-items: center; }
+.top h1 { font-size: 15px; font-weight: 500; color: #5C6661; }
+.btn { background: #151A1E; color: #fff; border-radius: 10px; padding: 12px 18px; font-size: 15px; font-weight: 600; }
+.hero { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 0; margin-top: 28px; border-top: 2px solid #151A1E; }
+.hero > div { padding: 22px 24px 26px 0; }
+.hero > div + div { border-left: 1px solid #DADFDC; padding-left: 24px; }
+.k { font-size: 14px; color: #5C6661; }
+.v { font-size: 64px; font-weight: 700; letter-spacing: -.04em; line-height: 1; margin-top: 10px; }
+.v.s { font-size: 40px; }
+.sub { font-size: 14px; margin-top: 10px; color: #5C6661; }
+.sub em { font-style: normal; color: #2F9E5B; font-weight: 600; }
+.bar { height: 10px; border-radius: 5px; background: #E4E8E5; margin-top: 18px; display: flex; overflow: hidden; }
+.bar span { display: block; }
+.week { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 30px; }
+.day { background: #fff; border: 1px solid #E1E5E2; border-radius: 12px; padding: 14px 16px; }
+.day .d { font-size: 13px; color: #5C6661; }
+.day .a { font-size: 24px; font-weight: 700; margin-top: 6px; letter-spacing: -.02em; }
+.day .n { font-size: 12px; color: #8A938F; margin-top: 2px; }
+.day.today { border-color: #151A1E; box-shadow: inset 0 0 0 1px #151A1E; }
+.col { width: 100%; height: 6px; border-radius: 3px; background: #E4E8E5; margin-top: 12px; overflow: hidden; } .col i { display: block; height: 100%; background: #2F9E5B; }
+h2 { font-size: 20px; letter-spacing: -.01em; margin: 40px 0 14px; display: flex; justify-content: space-between; align-items: baseline; }
+h2 small { font-size: 14px; font-weight: 500; color: #5C6661; }
+table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #E1E5E2; border-radius: 12px; overflow: hidden; }
+th { text-align: left; font-size: 13px; font-weight: 500; color: #5C6661; padding: 12px 18px; border-bottom: 1px solid #E1E5E2; }
+td { padding: 15px 18px; font-size: 15px; border-bottom: 1px solid #EEF1EF; }
+td.r, th.r { text-align: right; } td b { font-weight: 600; }
+.pill { font-size: 12.5px; font-weight: 600; padding: 4px 9px; border-radius: 999px; }
+.late { background: #FBE6E1; color: #B23E28; } .due { background: #EEF1EF; color: #3D4642; } .paid { background: #E0F2E7; color: #1F7A44; } .sent { background: #E8EEF9; color: #2F4E8C; }
+.flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 10px; border: 1px solid #E1E5E2; border-radius: 12px; background: #fff; }
+.flow > div { padding: 18px 20px; } .flow > div + div { border-left: 1px solid #EEF1EF; }
+.flow .n { font-size: 13px; color: #2F9E5B; font-weight: 700; } .flow .t { font-size: 17px; font-weight: 600; margin-top: 6px; } .flow p { font-size: 14px; color: #5C6661; margin-top: 4px; }
+</style></head><body><div class="app">
+<aside class="side"><div class="logo"><i></i>Ledgerline</div>
+<a class="on">Home</a><a>Invoices <b>48</b></a><a>Clients <b>21</b></a><a>Payments</a><a>Reports</a><a>Settings</a>
+<div class="foot">Northwind Creative<br>Plan: Studio</div></aside>
+<main>
+<div class="top"><h1>Thursday, 12 December</h1><span class="btn">New invoice</span></div>
+<section class="hero">
+  <div><div class="k">Owed to you</div><div class="v">$48,320</div><div class="sub"><em>$31,900</em> lands this week · $9,600 is late</div>
+  <div class="bar"><span style="width:66%;background:#2F9E5B"></span><span style="width:20%;background:#D5523A"></span><span style="width:14%;background:#C9CFCC"></span></div></div>
+  <div><div class="k">Average days to paid</div><div class="v s">9.4</div><div class="sub">Down from 23.1 in March</div></div>
+  <div><div class="k">Paid this month</div><div class="v s">$62,180</div><div class="sub">31 invoices · 24 by bank transfer</div></div>
+</section>
+<div class="week">
+  <div class="day today"><div class="d">Today</div><div class="a">$12,400</div><div class="n">2 invoices</div><div class="col"><i style="width:80%"></i></div></div>
+  <div class="day"><div class="d">Fri 13</div><div class="a">$8,250</div><div class="n">3 invoices</div><div class="col"><i style="width:55%"></i></div></div>
+  <div class="day"><div class="d">Mon 16</div><div class="a">$4,600</div><div class="n">1 invoice</div><div class="col"><i style="width:30%"></i></div></div>
+  <div class="day"><div class="d">Tue 17</div><div class="a">$6,650</div><div class="n">2 invoices</div><div class="col"><i style="width:42%"></i></div></div>
+  <div class="day"><div class="d">Wed 18</div><div class="a">—</div><div class="n">Nothing due</div><div class="col"><i style="width:0"></i></div></div>
+</div>
+<h2>Needs a nudge <small>3 late · reminders send at 9:00</small></h2>
+<table><tr><th>Invoice</th><th>Client</th><th>Sent</th><th>Status</th><th class="r">Amount</th></tr>
+<tr><td><b>INV-0412</b></td><td>Harbor &amp; Pine</td><td>14 Nov</td><td><span class="pill late">12 days late</span></td><td class="r"><b>$4,800</b></td></tr>
+<tr><td><b>INV-0418</b></td><td>Moss Studio</td><td>20 Nov</td><td><span class="pill late">6 days late</span></td><td class="r"><b>$3,200</b></td></tr>
+<tr><td><b>INV-0421</b></td><td>North Fold</td><td>22 Nov</td><td><span class="pill late">4 days late</span></td><td class="r"><b>$1,600</b></td></tr>
+<tr><td><b>INV-0433</b></td><td>Clearwater Co.</td><td>9 Dec</td><td><span class="pill sent">Opened twice</span></td><td class="r"><b>$7,500</b></td></tr>
+<tr><td><b>INV-0429</b></td><td>Fernhill Coffee</td><td>2 Dec</td><td><span class="pill due">Due Friday</span></td><td class="r"><b>$2,250</b></td></tr>
+<tr><td><b>INV-0427</b></td><td>Alder Books</td><td>1 Dec</td><td><span class="pill paid">Paid · bank</span></td><td class="r"><b>$5,900</b></td></tr>
+</table>
+<h2>Send an invoice <small>Four steps, was twelve</small></h2>
+<div class="flow"><div><div class="n">01</div><div class="t">Pick the client</div><p>Terms and address fill in.</p></div><div><div class="n">02</div><div class="t">Add the work</div><p>From time, a quote, or by hand.</p></div><div><div class="n">03</div><div class="t">Check the date</div><p>We show when it will land.</p></div><div><div class="n">04</div><div class="t">Send</div><p>Pay by bank, from the email.</p></div></div>
+<div style="height:40px"></div>
+</main></div></body></html>
