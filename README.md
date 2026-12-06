@@ -33,7 +33,7 @@ Static HTML, one CSS file (`site/css/lumen.css`) and one vanilla JS file (`site/
 ## How it's built
 
 - **Content is data.** `tools/content.py` holds every word. `tools/build.py` generates the pages, the sitemap and `cms/work-collection.csv` from it, so copy changes never touch markup by hand.
-- **Client-First structure.** The nesting is `section_*` › `padding-global` › `container-large` › `component_element`, on Webflow's 991 / 767 / 479 breakpoints. [WEBFLOW_BUILD.md](WEBFLOW_BUILD.md) is the Designer rebuild: variables, classes, components, interactions (native vs. a small embed), the CMS collection and per-page QA. `cms/work-collection.csv` imports the six case studies with every field.
+- **Client-First structure.** The nesting is `section_*` › `padding-global` › `container-large` › `component_element`, on Webflow's 991 / 767 / 479 breakpoints. [docs/webflow-port.md](docs/webflow-port.md) is the Designer rebuild: variables, classes, components, interactions (native vs. a small embed), the CMS collection and per-page QA. `cms/work-collection.csv` imports the six case studies with every field.
 - **Outlined type for the brand work.** `tools/marks.py` builds the six identity boards as SVG with type outlined from OFL fonts, so they render identically everywhere and need no web fonts. `tools/logo.py` outlines the wordmark.
 - **Responsive images.** `tools/photos.py` turns the source photos into WebP at 640 to 2048 px plus 1600 px JPEG for upload. Photos ship with `srcset` and `sizes`, and every `<img>` carries its real width and height.
 - **One typeface.** Inter Tight is self-hosted as a variable font. A 12-column grid with hairline rules does the structure: no cards, no shadows.

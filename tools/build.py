@@ -1,6 +1,6 @@
 """Builds the Lumen Studio site into ../site and the Webflow CMS CSV into ../cms.
 Class names follow Finsweet Client-First (section_*, padding-global, container-large, component_element),
-so the HTML maps 1:1 onto a Webflow Designer build (see WEBFLOW_BUILD.md).
+so the HTML maps 1:1 onto a Webflow Designer build (see docs/webflow-port.md).
 Run: python3 tools/build.py"""
 import os, csv, html, glob
 from content import STUDIO, WORK, SERVICES, PROCESS, PRICING, FAQ, TEAM, VALUES, CLIENTS, CLIENT_ROWS, EXTRA, CURRENTLY
