@@ -14,7 +14,7 @@ from scipy.ndimage import median_filter, gaussian_filter
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..")
 SRC = os.path.join(ROOT, "photos-incoming")
-INTER = os.path.expanduser("~/Library/Fonts/InterTight-VariableFont_wght.ttf")
+INTER = os.environ.get("INTER_TIGHT_TTF", os.path.expanduser("~/Library/Fonts/InterTight-VariableFont_wght.ttf"))
 SERIF = os.path.join(ROOT, "assets", "fonts", "InstrumentSerif-Regular.ttf")
 SS = 3  # supersampling for the flat artwork
 

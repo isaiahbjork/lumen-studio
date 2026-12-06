@@ -5,7 +5,7 @@ from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 HERE = os.path.dirname(os.path.abspath(__file__))
-f = instantiateVariableFont(TTFont(os.path.expanduser("~/Library/Fonts/InterTight-VariableFont_wght.ttf")), {"wght": 800})
+f = instantiateVariableFont(TTFont(os.environ.get("INTER_TIGHT_TTF", os.path.expanduser("~/Library/Fonts/InterTight-VariableFont_wght.ttf"))), {"wght": 800})
 gs, cmap, hmtx = f.getGlyphSet(), f.getBestCmap(), f["hmtx"]
 upm = f["head"].unitsPerEm
 def word(text, size, x0, base, track=-0.045):

@@ -53,8 +53,10 @@ python3 -m http.server -d site 8080   # open http://localhost:8080/
 python3 tools/build.py                # regenerate pages, sitemap and the CMS CSV after editing tools/content.py
 ```
 
-There is no build step. `tools/deploy.sh` publishes `site/` to the `gh-pages` branch, which GitHub Pages serves.
+There is no build step. `tools/deploy.sh` publishes `site/` to `gh-pages`. The image tools (`logo.py`, `marks.py`, `composite.py`) need Inter Tight (SIL OFL): set `INTER_TIGHT_TTF` to the variable TTF.
 
 ## Credits
 
 The project, studio and team photos were generated for this site with Google Flow, and the team portraits are not real people. The Pellham & Ross building photos come from Unsplash. All fonts are SIL OFL. The details are in [CREDITS.md](CREDITS.md).
+
+Designed and built by [Isaiah Bjorklund](https://isaiahbjork.com).

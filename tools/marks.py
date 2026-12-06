@@ -11,7 +11,7 @@ from fontTools.pens.transformPen import TransformPen
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..")
 OUT = os.path.join(ROOT, "site", "images", "marks"); os.makedirs(OUT, exist_ok=True)
 FD = os.path.join(ROOT, "assets", "fonts")
-INTER = os.path.expanduser("~/Library/Fonts/InterTight-VariableFont_wght.ttf")
+INTER = os.environ.get("INTER_TIGHT_TTF", os.path.expanduser("~/Library/Fonts/InterTight-VariableFont_wght.ttf"))
 if not os.path.exists(INTER): INTER = os.path.join(ROOT, "site", "fonts", "inter-tight.woff2")
 
 _cache = {}
